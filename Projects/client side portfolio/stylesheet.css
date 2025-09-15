@@ -1,0 +1,239 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.home-image {
+  width: 400px; 
+  height: auto; 
+  float: left;
+  margin-right: 20px;
+}
+
+.text-content {
+  overflow: hidden;
+  padding-top: 200px;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none; 
+  margin: 0 15px;
+  font-size: 1.2rem;
+}
+
+nav a:hover {
+  text-decoration: underline; 
+}
+
+nav .current {
+  font-weight: bold;
+  text-decoration: none;
+  cursor: default;
+}
+
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  color: #4CAF50;
+}
+
+.gallery-section {
+  margin-bottom: 3rem;
+}
+
+.gallery {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+}
+
+.gallery-image {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.prev {
+  left: 0;
+}
+
+.next {
+  right: 0;
+}
+
+.no-underline {
+  text-decoration: none;
+}
+
+.image-container {
+  margin-bottom: 2rem;
+}
+
+.image-container img {
+  width: 200px;
+  height: auto;
+  border-radius: 70%;
+}
+
+.about-info {
+  text-align: left;
+  margin: 0 auto;
+  width: 70%;
+}
+
+.about-info ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.about-info li {
+  margin: 10px 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9;
+}
+
+#passwordStrength {
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+#charCount {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+form div input[type="text"], form div input[type="email"], form div input[type="password"] {
+  border-radius: 5px;
+}
+
+form p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+
+
+
+footer {
+  text-align: center; 
+  padding: 1rem; 
+  color: rgb(0, 0, 0); 
+  margin-top: 2rem; 
+}
